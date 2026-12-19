@@ -2,7 +2,7 @@
 card:
   division: Faculty Advisor
   report_mode: Automation
-  name: Siddhant Kolase
+  name: Faculty Advisor
   role: Faculty Advisor
   image: https://i.pinimg.com/474x/1d/ec/e2/1dece2c8357bdd7cee3b15036344faf5.jpg
 automation:
