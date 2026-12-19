@@ -12,7 +12,7 @@ overview:
     practical aircraft engineering.
 
 
-    Driven by technical curiosity and competitive ambition, we continually challenge ourselves through national-level engineering competitions, including SAEISS Design, Development and Competition (DDC). We strive to build more than aircraft — we build engineering capabilities, practical expertise, and a culture of innovation.
+    Driven by technical curiosity and competitive ambition, we continually challenge ourselves through national-level engineering competitions, including SAEISS DDC ,SAEINDIA AeroTHON. We strive to build more than aircraft — we build engineering capabilities, practical expertise, and a culture of innovation.
 philosophy:
   - title: Design with Intent
     body: Every aircraft begins with a purpose. We approach design through
