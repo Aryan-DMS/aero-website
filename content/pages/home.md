@@ -1,39 +1,40 @@
 ---
 hero:
-  overline: AERIAL MARTIAL
+  overline: TEAM AERIAL MARTIAL
   headline: Engineering the future of <span>unmanned</span> flight.
-  desc: A student aerospace team designing, fabricating, and deploying
-    high-performance unmanned aerial systems.
-  footer_line: DESIGN / FABRICATION / TESTING / DEPLOYMENT
+  desc: A student aerospace club/team designing and deploying competition ready
+    Unmanned Aerial Vehicles.
+  footer_line: DESIGN / ANALYSIS / TESTING / DEPLOYMENT
 stats:
   - value: AIR 2
     label: Peak National Standing
   - value: 20+
-    label: Mission Deployments
+    label: UAV CREATED
   - value: 15+
-    label: Active Personnel
+    label: Active Members
   - value: 10+
     label: Years Operational
 mission:
   overline: WHO WE ARE
-  headline: Engineering the <span>future</span>,<br>one flight at a time.
-  body: Aerial Martial is a student-led engineering division focused on design,
-    manufacturing, embedded systems, and autonomous control. We build
-    competition-ready aircraft that perform on national stages while mentoring
-    the next generation of aerospace innovators.
+  headline: Engineering the <span>future</span><br>of UAV Systems .
+  body: Team Aerial Martial is a student-led engineering club focused on
+    designing, manufacturing, testing and deploying Unmanned Aerial Vehicles. We
+    build competition-ready aircraft that compete on national stages like
+    SAEISS-DDC and SAEINDIA AeroTHON while mentoring and guiding next generation
+    of engineering minds.
 cinematic_quote:
-  text: It’s better to be on the ground wishing you were in the air than in the
-    air wishing you were on the ground
-  author: Traditional Aviation Wisdom
+  text: Scientists study the world as it is; engineers create the world that has
+    never been
+  author: Theodore von Kármán
 marquee:
   - SOLIDWORKS
   - ANSYS FLUENT
   - MATLAB
-  - ARDUINO
-  - PIXHAWK
-  - ROS
+  - AUTOCAD
+  - CATIA
+  - XFOIL
 cta:
   headline: Ready for Takeoff?
-  desc: Join the engineering team that competes, innovates, and builds the future
-    of flight.
+  desc: Join the engineering team that competes, innovates and build the future of
+    flights.
 ---
